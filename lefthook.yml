@@ -1,0 +1,5 @@
+pre-commit:
+  commands:
+    validate:
+      glob: "public/**/*.html"
+      run: nub run validate
