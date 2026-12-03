@@ -18,6 +18,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: nubjs/setup-nub@v0
+        with:
+          node-version-file: .node-version
       - run: nub install
       - run: nub run validate
 
